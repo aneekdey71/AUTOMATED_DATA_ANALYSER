@@ -1,9 +1,11 @@
-# AUTOMATED_DATA_ANALYSER
-
 # 📊 Automated Data Analyzer & Visualization System
 
 An interactive **Streamlit** web app that takes a raw CSV/Excel file and walks it through the full EDA workflow: **upload → audit → outlier inspection → cleaning → visualization → AI-assisted analysis → export**. Built with Python, Pandas, Plotly and the **Groq API** (LLM-powered cleaning and Q&A).
 
+> 🔗 **Live demo:** _add your Streamlit Community Cloud link here_
+> 🎥 **Demo video / GIF:** _add a screen recording here_
+
+![App Screenshot](screenshots/overview.png)
 
 ---
 
