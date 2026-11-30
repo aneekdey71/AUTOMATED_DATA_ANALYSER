@@ -2,11 +2,10 @@
 
 An interactive **Streamlit** web app that takes a raw CSV/Excel file and walks it through the full EDA workflow: **upload → audit → outlier inspection → cleaning → visualization → AI-assisted analysis → export**. Built with Python, Pandas, Plotly and the **Groq API** (LLM-powered cleaning and Q&A).
 
-> 🔗 **Live demo:** _add your Streamlit Community Cloud link here_
-> 🎥 **Demo video / GIF:** _add a screen recording here_
 ![App Screenshot 1](screenshots/Screenshot%201.png)
 ![App Screenshot 2](screenshots/Screenshot%202.png)
 ![App Screenshot 3](screenshots/Screenshot%203.png)
+
 ---
 
 ## ✨ Features
@@ -38,6 +37,7 @@ Bar, Pie, Line, Scatter, Histogram, Box plots and filtered tables, with row-rang
 ---
 
 ## 🛠️ Tech Stack
+
 | Area | Tools |
 |---|---|
 | Language | Python 3 |
@@ -53,8 +53,8 @@ Bar, Pie, Line, Scatter, Histogram, Box plots and filtered tables, with row-rang
 
 ```bash
 # 1. Clone
-git clone https://github.com/<your-username>/automated-data-analyzer.git
-cd automated-data-analyzer
+git clone [https://github.com/aneekdey71/AUTOMATED_DATA_ANALYSER.git](https://github.com/aneekdey71/AUTOMATED_DATA_ANALYSER.git)
+cd AUTOMATED_DATA_ANALYSER
 
 # 2. (Optional) virtual environment
 python -m venv venv
@@ -64,9 +64,7 @@ source venv/bin/activate        # Windows: venv\Scripts\activate
 pip install -r requirements.txt
 
 # 4. Run
-streamlit run automated_data_analyzer.py
-```
-
+streamlit run main.py
 ### 🔑 Groq API key
 Get a free key at [console.groq.com](https://console.groq.com) and either paste it into the sidebar or set it as an environment variable:
 
@@ -98,7 +96,6 @@ automated-data-analyzer/
 - Support for large files and database connections
 - Automated PDF/HTML report export
 - More outlier methods (Z-score, Isolation Forest)
-- Feature engineering suggestions
 
 ## 👤 Author
 **Aneek** — B.Tech CSE (AI/ML), Bangalore
