@@ -1,1 +1,8 @@
-
+streamlit>=1.40
+pandas>=2.0
+numpy
+plotly
+seaborn
+groq
+openpyxl
+xlsxwriter
