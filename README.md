@@ -102,7 +102,7 @@ automated-data-analyzer/
 
 ## 👤 Author
 **Aneek** — B.Tech CSE (AI/ML), Bangalore
-[LinkedIn](https://linkedin.com/in/your-profile) · [GitHub](https://github.com/your-username)
+[LinkedIn](https://www.linkedin.com/in/aneek-dey/)
 
 ## 📄 License
 MIT
