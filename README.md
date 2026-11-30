@@ -4,9 +4,9 @@ An interactive **Streamlit** web app that takes a raw CSV/Excel file and walks i
 
 > 🔗 **Live demo:** _add your Streamlit Community Cloud link here_
 > 🎥 **Demo video / GIF:** _add a screen recording here_
-
-![App Screenshot](screenshots/overview.png)
-
+![App Screenshot 1](screenshots/Screenshot%201.png)
+![App Screenshot 2](screenshots/Screenshot%202.png)
+![App Screenshot 3](screenshots/Screenshot%203.png)
 ---
 
 ## ✨ Features
